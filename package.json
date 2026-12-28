@@ -1,0 +1,14 @@
+{
+  "name": "turbo-race-upgraded",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Upgraded multiplayer Three.js car racing game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
